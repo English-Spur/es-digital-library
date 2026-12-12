@@ -83,7 +83,7 @@
       <div class="text-center space-y-1.5">
         <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-[#059669] text-[10px] font-extrabold uppercase border border-emerald-200">Single-Device Protected</span>
         <h2 class="text-xl font-extrabold text-[#064E3B]">আপনার স্টাডি লাইব্রেরি খুলুন</h2>
-        <p class="text-xs text-slate-500">স্যারের দেওয়া আপনার নাম, WhatsApp নম্বর ও পাসওয়ার্ড দিয়ে লগইন করুন। প্রথমবার লগইন করার সাথে সাথে অ্যাকাউন্টটি শুধুমাত্র আপনার এই একটি ডিভাইসের জন্য লক হয়ে যাবে।</p>
+        <p class="text-xs text-slate-500">স্যারের দেওয়া আপনার নাম, WhatsApp নম্বর ও পাসওয়ার্ড দিয়ে লগইন করুন। প্রথমবার লগইন করার সাথে সাথে অ্যাকাউন্টটি শুধুমাত্র আপনার এই একটি ডিভাইসের জন্য লক হয়ে যাবে।</p>
       </div>
       <form id="studentReaderLoginForm" class="space-y-3.5">
         <div>
@@ -95,7 +95,7 @@
           <input id="stuPhone" type="tel" maxlength="10" required placeholder="১০ সংখ্যার WhatsApp নম্বর" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm outline-none focus:border-[#059669]" />
         </div>
         <div>
-          <label for="stuPass" class="block text-xs font-bold text-slate-700 mb-1">পাসওয়ার্ড</label>
+          <label for="stuPass" class="block text-xs font-bold text-slate-700 mb-1">পাসওয়ার্ড</label>
           <div class="relative">
             <input id="stuPass" type="password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 pr-12 rounded-xl border border-slate-200 text-sm outline-none focus:border-[#059669]" />
             <button type="button" id="btnToggleStuPw" class="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-500 hover:text-[#059669]">দেখুন</button>
@@ -111,20 +111,20 @@
   <section id="deviceLockedView" class="hidden flex-1 flex items-center justify-center p-4">
     <div class="bg-red-950/90 border-2 border-red-500 rounded-3xl max-w-md w-full p-8 text-center space-y-4 shadow-2xl">
       <div class="w-16 h-16 rounded-full bg-red-600/20 border border-red-500 text-red-400 flex items-center justify-center mx-auto text-3xl">🔒</div>
-      <h2 class="text-xl font-extrabold text-white" id="lockScreenTitle">অননুমোদিত ডিভাইস — লক করা হয়েছে</h2>
+      <h2 class="text-xl font-extrabold text-white" id="lockScreenTitle">অননুমোদিত ডিভাইস — লক করা হয়েছে</h2>
       <p class="text-xs sm:text-sm text-red-200 leading-relaxed" id="lockScreenMsg">
-        এই অ্যাকাউন্ট ও বই অন্য একটি ডিভাইসের জন্য লক করা আছে। শেয়ার করা বা অন্য কারও ফোনে এটি খোলা সম্পূর্ণ নিষিদ্ধ।
+        এই অ্যাকাউন্ট ও বই অন্য একটি ডিভাইসের জন্য লক করা আছে। শেয়ার করা বা অন্য কারও ফোনে এটি খোলা সম্পূর্ণ নিষিদ্ধ।
       </p>
       <div class="bg-black/40 rounded-xl p-3 text-[11px] font-mono text-red-300" id="lockDeviceCode"></div>
     </div>
   </section>
 
-  <!-- স্টুডেন্টের নির্ধারিত বইয়ের লাইব্রেরি -->
+  <!-- স্টুডেন্টের নির্ধারিত বইয়ের লাইব্রেরি -->
   <section id="libraryView" class="hidden flex-1 max-w-5xl w-full mx-auto p-4 sm:p-6 space-y-5">
     <div class="bg-slate-800/80 border border-emerald-500/30 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
       <div>
         <h2 class="text-base sm:text-lg font-extrabold text-[#FDE047]">📚 আপনার জন্য নির্ধারিত বই ও নোটস</h2>
-        <p class="text-xs text-slate-300">বইয়ে ক্লিক করুন এবং সাধারণ PDF-এর মতো উপর-নিচ স্ক্রল ও দুই আঙুলে জুম করে পড়ুন।</p>
+        <p class="text-xs text-slate-300">বইয়ে ক্লিক করুন এবং সাধারণ PDF-এর মতো উপর-নিচ স্ক্রল ও দুই আঙুলে জুম করে পড়ুন।</p>
       </div>
       <span id="libraryBookCount" class="px-3 py-1 rounded-full bg-[#064E3B] border border-[#C5A059] text-[#FDE047] text-xs font-extrabold">0 টি বই</span>
     </div>
@@ -132,13 +132,13 @@
     <div id="assignedDocsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
   </section>
 
-  <!-- ফুল-স্ক্রিন কন্টিনিউয়াস স্ক্রল বুক রিডার -->
+  <!-- ফুল-স্ক্রিন কন্টিনিউয়াস স্ক্রল বুক রিডার -->
   <section id="canvasViewerSection" class="hidden flex-1 flex flex-col items-center bg-slate-950 py-2 px-1.5 sm:px-4 relative">
     <div id="blurPrivacyOverlay" class="hidden fixed inset-0 z-50 bg-slate-950/95 flex items-center justify-center p-6 text-center">
       <div class="space-y-2">
         <p class="text-2xl">🛡️</p>
         <p class="text-base font-extrabold text-[#FDE047]">স্ক্রিন সুরক্ষিত আছে</p>
-        <p class="text-xs text-slate-300">পড়া চালিয়ে যেতে রিডার উইন্ডোর ভেতরে ক্লিক করুন।</p>
+        <p class="text-xs text-slate-300">পড়া চালিয়ে যেতে রিডার উইন্ডোর ভেতরে ক্লিক করুন।</p>
       </div>
     </div>
 
@@ -180,6 +180,7 @@
     let pageObserver = null;
     const renderedPagesSet = new Set();
     const renderingPagesSet = new Set();
+    let cachedDeviceFp = null;
 
     function showToast(msg) {
       const el = document.getElementById("readerToast");
@@ -192,16 +193,63 @@
       return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     }
 
+    function getCanvasSignature() {
+      try {
+        const c = document.createElement("canvas");
+        c.width = 160;
+        c.height = 32;
+        const ctx = c.getContext("2d");
+        if (!ctx) return "";
+        ctx.textBaseline = "top";
+        ctx.font = "14px Arial, sans-serif";
+        ctx.fillStyle = "#064E3B";
+        ctx.fillText("ES-DRM-SIG-01", 4, 4);
+        return c.toDataURL().slice(-32);
+      } catch (e) {
+        return "";
+      }
+    }
+
     function getDeviceFingerprint() {
+      if (cachedDeviceFp) return cachedDeviceFp;
+
       const KEY = "es_pdf_device_fp_v1";
       try {
         const existing = localStorage.getItem(KEY);
-        if (existing) return existing;
+        if (existing) {
+          cachedDeviceFp = existing;
+          return existing;
+        }
       } catch (e) {}
-      const raw = [navigator.userAgent, screen.width, screen.height, screen.colorDepth, Intl.DateTimeFormat().resolvedOptions().timeZone || ""].join("|");
-      let hash = 0;
-      for (let i = 0; i < raw.length; i++) { hash = ((hash << 5) - hash) + raw.charCodeAt(i); hash |= 0; }
-      const fp = "PDFDEV-" + Math.abs(hash).toString(36).toUpperCase() + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+
+      // Deterministic hardware/browser signature (NO Math.random, rotation-safe, works even when localStorage is blocked)
+      const sw = Math.min(screen.width || 0, screen.height || 0);
+      const sh = Math.max(screen.width || 0, screen.height || 0);
+      const raw = [
+        navigator.userAgent || "",
+        navigator.platform || "",
+        navigator.language || "",
+        navigator.hardwareConcurrency || 0,
+        navigator.maxTouchPoints || 0,
+        window.devicePixelRatio || 1,
+        sw,
+        sh,
+        screen.colorDepth || 0,
+        Intl.DateTimeFormat().resolvedOptions().timeZone || "",
+        getCanvasSignature()
+      ].join("|");
+
+      let h1 = 0x811c9dc5;
+      let h2 = 0x9e3779b9;
+      for (let i = 0; i < raw.length; i++) {
+        const ch = raw.charCodeAt(i);
+        h1 ^= ch;
+        h1 = Math.imul(h1, 0x01000193);
+        h2 = ((h2 << 5) - h2 + ch) | 0;
+      }
+
+      const fp = "PDFDEV-" + (h1 >>> 0).toString(36).toUpperCase() + "-" + (h2 >>> 0).toString(36).toUpperCase().slice(0, 6);
+      cachedDeviceFp = fp;
       try { localStorage.setItem(KEY, fp); } catch (e) {}
       return fp;
     }
@@ -278,7 +326,7 @@
       }
 
       const resp = await fetch(rawUrl);
-      if (!resp.ok) throw new Error("বইয়ের ফাইলটি খুঁজে পাওয়া যায়নি (" + resp.status + ")");
+      if (!resp.ok) throw new Error("বইয়ের ফাইলটি খুঁজে পাওয়া যায়নি (" + resp.status + ")");
       return new Uint8Array(await resp.arrayBuffer());
     }
 
@@ -378,7 +426,7 @@
       } finally {
         if (btnEl) {
           btnEl.disabled = false;
-          btnEl.textContent = "📖 বইটি পড়ুন →";
+          btnEl.textContent = "📖 বইটি পড়ুন →";
         }
       }
     }
@@ -389,18 +437,18 @@
       const snap = await userRef.get();
       if (!snap.exists) {
         clearPersistentSession();
-        throw new Error("আপনার WhatsApp নম্বরটি রেজিস্টার্ড নয়। স্যারের সাথে যোগাযোগ করুন।");
+        throw new Error("আপনার WhatsApp নম্বরটি রেজিস্টার্ড নয়। স্যারের সাথে যোগাযোগ করুন।");
       }
 
       const userData = snap.data();
       if (userData.status !== "active" || (userData.expiresAtMs && Date.now() > userData.expiresAtMs)) {
-        wipeAndLockScreen("মেয়াদ শেষ বা অ্যাকাউন্ট বন্ধ", "আপনার PDF অ্যাক্সেসের মেয়াদ শেষ হয়েছে বা স্যার সাময়িকভাবে বন্ধ করেছেন।");
+        wipeAndLockScreen("মেয়াদ শেষ বা অ্যাকাউন্ট বন্ধ", "আপনার PDF অ্যাক্সেসের মেয়াদ শেষ হয়েছে বা স্যার সাময়িকভাবে বন্ধ করেছেন।");
         return;
       }
 
       if (userData.deviceId && userData.deviceId !== myDevice) {
         wipeAndLockScreen(
-          "অননুমোদিত ডিভাইস — লক করা হয়েছে",
+          "অননুমোদিত ডিভাইস — লক করা হয়েছে",
           "এই অ্যাকাউন্ট ও বই অন্য একটি ডিভাইসে লক করা আছে। অন্য কোনো ফোন বা ব্রাউজারে এটি খোলা যাবে না।"
         );
         return;
@@ -424,12 +472,12 @@
       if (unsubStudent) unsubStudent();
       unsubStudent = userRef.onSnapshot((docSnap) => {
         if (!docSnap.exists) {
-          wipeAndLockScreen("অ্যাকাউন্ট রিমুভ করা হয়েছে", "অ্যাডমিন আপনার অ্যাকাউন্টটি রিমুভ করেছেন।");
+          wipeAndLockScreen("অ্যাকাউন্ট রিমুভ করা হয়েছে", "অ্যাডমিন আপনার অ্যাকাউন্টটি রিমুভ করেছেন।");
           return;
         }
         const d = docSnap.data();
         if (d.status !== "active" || (d.expiresAtMs && Date.now() > d.expiresAtMs) || (d.deviceId && d.deviceId !== myDevice)) {
-          wipeAndLockScreen("অ্যাক্সেস বন্ধ করা হয়েছে", "অ্যাডমিন অ্যাক্সেস বন্ধ করেছেন অথবা অন্য ডিভাইস থেকে চেষ্টা করা হয়েছে।");
+          wipeAndLockScreen("অ্যাক্সেস বন্ধ করা হয়েছে", "অ্যাডমিন অ্যাক্সেস বন্ধ করেছেন অথবা অন্য ডিভাইস থেকে চেষ্টা করা হয়েছে।");
         }
       });
 
@@ -444,7 +492,7 @@
         );
         renderAssignedDocs(assignedBooksList);
 
-        // রিফ্রেশ করার আগে যে বইটি পড়া হচ্ছিল সেটি স্বয়ংক্রিয়ভাবে আবার খুলে দেওয়া
+        // রিফ্রেশ করার আগে যে বইটি পড়া হচ্ছিল সেটি স্বয়ংক্রিয়ভাবে আবার খুলে দেওয়া
         if (autoResumeBook && !didAutoResume) {
           didAutoResume = true;
           const lastDocId = getLastOpenDocId();
@@ -465,7 +513,7 @@
       document.getElementById("libraryBookCount").textContent = docs.length + " টি বই";
 
       if (!docs.length) {
-        grid.innerHTML = `<div class="col-span-full bg-slate-800/60 border border-slate-700 rounded-2xl p-8 text-center text-xs sm:text-sm text-slate-400">আপনার অ্যাকাউন্টে এখনও কোনো বই অ্যাসাইন করা হয়নি। স্যার বই অ্যাসাইন করলেই এখানে দেখতে পাবেন।</div>`;
+        grid.innerHTML = `<div class="col-span-full bg-slate-800/60 border border-slate-700 rounded-2xl p-8 text-center text-xs sm:text-sm text-slate-400">আপনার অ্যাকাউন্টে এখনও কোনো বই অ্যাসাইন করা হয়নি। স্যার বই অ্যাসাইন করলেই এখানে দেখতে পাবেন।</div>`;
         return;
       }
 
@@ -480,7 +528,7 @@
             <p class="text-[11px] text-slate-400">প্রকাশিত: ${escapeHtml(d.createdAtStr || '')}</p>
           </div>
           <button type="button" data-open-book="${escapeHtml(d.docId)}" class="btn-open-book w-full py-3 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-xs font-extrabold transition shadow-md">
-            📖 বইটি পড়ুন →
+            📖 বইটি পড়ুন →
           </button>
         </div>
       `).join("");
@@ -511,11 +559,11 @@
         try {
           parsed = JSON.parse(new TextDecoder().decode(rawBytes));
         } catch (e) {
-          wipeAndLockScreen("ফাইল ফরম্যাট সঠিক নয়", "বইয়ের ফাইলটি সঠিক নয়।");
+          wipeAndLockScreen("ফাইল ফরম্যাট সঠিক নয়", "বইয়ের ফাইলটি সঠিক নয়।");
           return;
         }
         if (parsed.format !== "ES_SECURE_DRM_V1" || !parsed.docId || !parsed.cipher || !parsed.iv) {
-          wipeAndLockScreen("ফাইল ফরম্যাট সঠিক নয়", "বইয়ের ফাইলটি সঠিক নয়।");
+          wipeAndLockScreen("ফাইল ফরম্যাট সঠিক নয়", "বইয়ের ফাইলটি সঠিক নয়।");
           return;
         }
         docId = parsed.docId;
@@ -529,18 +577,18 @@
       const docSnap = await docRef.get();
 
       if (!docSnap.exists) {
-        wipeAndLockScreen("বইটি মুছে ফেলা হয়েছে", "অ্যাডমিন এই বইটি রিমুভ করেছেন।", null);
+        wipeAndLockScreen("বইটি মুছে ফেলা হয়েছে", "অ্যাডমিন এই বইটি রিমুভ করেছেন।", null);
         return;
       }
 
       const meta = docSnap.data();
 
       if (meta.revoked) {
-        wipeAndLockScreen("বই লক করা আছে", "অ্যাডমিন এই বইটির অ্যাক্সেস বন্ধ করে দিয়েছেন।", docId);
+        wipeAndLockScreen("বই লক করা আছে", "অ্যাডমিন এই বইটির অ্যাক্সেস বন্ধ করে দিয়েছেন।", docId);
         return;
       }
       if (!Array.isArray(meta.allowedPhones) || !meta.allowedPhones.includes(currentStudent.phone) || currentStudent.deviceId !== myDevice) {
-        wipeAndLockScreen("অননুমোদিত অ্যাক্সেস — লক করা হয়েছে", "এই বইটি আপনার ডিভাইসের জন্য অনুমোদিত নয়।", docId);
+        wipeAndLockScreen("অননুমোদিত অ্যাক্সেস — লক করা হয়েছে", "এই বইটি আপনার ডিভাইসের জন্য অনুমোদিত নয়।", docId);
         return;
       }
 
@@ -564,7 +612,7 @@
         if (unsubActiveDoc) unsubActiveDoc();
         unsubActiveDoc = docRef.onSnapshot((liveSnap) => {
           if (!liveSnap.exists || liveSnap.data().revoked || !(liveSnap.data().allowedPhones || []).includes(currentStudent.phone)) {
-            wipeAndLockScreen("বইটি রিমোটলি লক করা হয়েছে", "অ্যাডমিন এই মুহূর্তে বইটি বন্ধ করে দিয়েছেন।");
+            wipeAndLockScreen("বইটি রিমোটলি লক করা হয়েছে", "অ্যাডমিন এই মুহূর্তে বইটি বন্ধ করে দিয়েছেন।");
           }
         });
 
@@ -584,7 +632,7 @@
 
         await setupContinuousScrollPages();
       } catch (err) {
-        wipeAndLockScreen("ডিক্রিপ্ট ব্যর্থ — লক করা হয়েছে", "বইটি খোলা সম্ভব হয়নি।", docId);
+        wipeAndLockScreen("ডিক্রিপ্ট ব্যর্থ — লক করা হয়েছে", "বইটি খোলা সম্ভব হয়নি।", docId);
       }
     }
 
@@ -676,7 +724,7 @@
     document.getElementById("btnToggleSepia").addEventListener("click", () => {
       isSepiaMode = !isSepiaMode;
       document.getElementById("pdfPagesContainer").classList.toggle("sepia-mode", isSepiaMode);
-      showToast(isSepiaMode ? "চোখের আরামের ওয়ার্ম মোড চালু" : "সাধারণ সাদা পেজ মোড");
+      showToast(isSepiaMode ? "চোখের আরামের ওয়ার্ম মোড চালু" : "সাধারণ সাদা পেজ মোড");
     });
 
     document.getElementById("btnBackToLibrary").addEventListener("click", () => {
@@ -709,15 +757,15 @@
       btn.textContent = "ডিভাইস যাচাই হচ্ছে...";
       try {
         const snap = await db.collection("es_pdf_students").doc(phone).get();
-        if (!snap.exists) throw new Error("এই WhatsApp নম্বরটি রেজিস্টার্ড নয়।");
+        if (!snap.exists) throw new Error("এই WhatsApp নম্বরটি রেজিস্টার্ড নয়।");
         const data = snap.data();
 
         if (data.name && data.name.trim().toLowerCase() !== enteredName.toLowerCase()) {
-          throw new Error("নামটি সঠিক নয়। স্যারের দেওয়া সঠিক নামটি লিখুন।");
+          throw new Error("নামটি সঠিক নয়। স্যারের দেওয়া সঠিক নামটি লিখুন।");
         }
 
         const pwHash = await hashPassword(pw);
-        if (data.passwordHash && data.passwordHash !== pwHash) throw new Error("পাসওয়ার্ড ভুল হয়েছে।");
+        if (data.passwordHash && data.passwordHash !== pwHash) throw new Error("পাসওয়ার্ড ভুল হয়েছে।");
         await startStudentReaderSession(phone, false);
       } catch (error) {
         err.textContent = error.message;
@@ -734,7 +782,7 @@
       location.href = location.pathname;
     });
 
-    // পেজ লোড বা রিফ্রেশ হলে সেভ করা সেশন স্বয়ংক্রিয়ভাবে রিস্টোর করা
+    // পেজ লোড বা রিফ্রেশ হলে সেভ করা সেশন স্বয়ংক্রিয়ভাবে রিস্টোর করা
     (async function restoreSavedStudentSession() {
       let savedRaw = null;
       try {
